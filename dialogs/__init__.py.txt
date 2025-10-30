@@ -1,0 +1,2 @@
+# dialogs/__init__.py
+# Empty file to make dialogs a Python package
